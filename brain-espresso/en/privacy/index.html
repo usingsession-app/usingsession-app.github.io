@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy policy – Brain Espresso</title>
+    <meta
+      name="description"
+      content="What data the app Brain Espresso sends, when, why, and how to delete it."
+    />
+    <link rel="stylesheet" href="../../../style.css" />
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Pages">
+        <ul class="links">
+          <li><a href="../../uk/privacy/" lang="uk" hreflang="uk">Українською</a></li>
+          <li><a href="../terms/">Terms of use</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Privacy policy of Brain Espresso</h1>
+      <p class="date">Effective date: 17 December 2026</p>
+
+      <section id="summary" class="card">
+        <h2>In short</h2>
+        <ul>
+          <li>The app works offline and without an account.</li>
+          <li>It sends statistics and error reports only after you answer “Yes”.</li>
+          <li>
+            The question appears only on a phone set up for Ukraine: the region of a phone language
+            and the time zone are Ukrainian. The app reads these phone settings, not your location.
+            So a person abroad with the same settings also sees the question.
+          </li>
+          <li>The game works the same with any answer.</li>
+          <li>
+            You can turn the statistics off at any time and
+            <a href="#delete">ask us to delete the data</a>.
+          </li>
+        </ul>
+      </section>
+
+      <section id="controller">
+        <h2>1. Who is responsible for the data</h2>
+        <p>
+          The developer of the app is responsible for your data (the data controller). “We” in this
+          policy means the developer.
+        </p>
+        <ul>
+          <li>Name: {{DEVELOPER_NAME}}</li>
+          <li>Address: {{DEVELOPER_ADDRESS}}</li>
+          <li>Email: <a href="mailto:usingsession.app@gmail.com">usingsession.app@gmail.com</a></li>
+          <li>Developer name on Google Play: UsingSession</li>
+        </ul>
+      </section>
+
+      <section id="data">
+        <h2>2. What the app sends after “Yes”</h2>
+        <table>
+          <caption>
+            What we record about the game
+          </caption>
+          <tbody>
+            <tr>
+              <th scope="row">Opening the app</th>
+              <td>The fact that the app was opened, and the time.</td>
+            </tr>
+            <tr>
+              <th scope="row">Each round</th>
+              <td>
+                Game, mode, level, way of answering, task types, length in seconds, how the round
+                ended, language of the app.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Each task type in a round</th>
+              <td>
+                How many tasks were asked, answered wrong, not answered in time, and answered right
+                after a second try.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Error reports</th>
+              <td>
+                The type of the error, its message and the place in the code. In the messages of
+                JavaScript errors we hide the text in double quotes, because it can hold a task.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>
+            What the PostHog library adds to each event
+          </caption>
+          <tbody>
+            <tr>
+              <th scope="row">App</th>
+              <td>
+                Name and version of the app, name and version of the PostHog library, and its
+                service marks.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Phone</th>
+              <td>
+                Manufacturer, model and technical model code, type of device, and whether it is an
+                emulator.
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Android</th>
+              <td>Android version and build number.</td>
+            </tr>
+            <tr>
+              <th scope="row">Screen</th>
+              <td>Screen size and density.</td>
+            </tr>
+            <tr>
+              <th scope="row">Phone settings</th>
+              <td>Language and time zone.</td>
+            </tr>
+            <tr>
+              <th scope="row">Connection</th>
+              <td>Name of the mobile operator.</td>
+            </tr>
+            <tr>
+              <th scope="row">Numbers and time</th>
+              <td>
+                A random install number, a random session number, the time of the event and the time
+                of sending.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          The install number is the same in all events of one installation, so we can see that they
+          come from the same copy of the app. It does not tell us who you are.
+        </p>
+        <p>
+          <strong>The app does not send</strong> your name, email, contacts, location, advertising
+          ID, scores, answers or the text of the tasks.
+        </p>
+        <p>
+          <strong>IP address.</strong> Every internet connection shows the IP address to the server.
+          Our PostHog project is set not to store it with the events and not to work out a country
+          from it.
+        </p>
+      </section>
+
+      <section id="purpose">
+        <h2>3. Why we need the data</h2>
+        <p>
+          We want to see which games people play and where they make mistakes, and to find and fix
+          errors in the app.
+        </p>
+        <p>
+          The legal basis is your consent. We do not sell the data, do not use it for advertising
+          and do not make decisions about you from it.
+        </p>
+      </section>
+
+      <section id="processor">
+        <h2>4. Who processes the data</h2>
+        <p>
+          The statistics and the error reports are processed for us by PostHog, Inc., a company from
+          the USA. It is our data processor and works under a data processing agreement. The servers
+          are in Frankfurt, Germany (EU).
+        </p>
+        <p>
+          PostHog uses other companies as subcontractors:
+          <a href="https://posthog.com/subprocessors">the list of PostHog</a>. Because PostHog is a
+          US company, access to the data from outside the EU cannot be fully excluded.
+        </p>
+        <p>The developer looks at the data from Ukraine.</p>
+      </section>
+
+      <section id="storage">
+        <h2>5. How long the data is kept</h2>
+        <p>
+          Events are kept for 1 year. PostHog clears expired data about once a month, so it can stay
+          for up to about two more months.
+        </p>
+        <p>Deleted data stays in the backups of PostHog for about two more weeks.</p>
+      </section>
+
+      <section id="delete">
+        <h2>6. How to stop the statistics and delete the data</h2>
+        <ol>
+          <li>In the app, open Settings and turn off “Statistics and error reports”.</li>
+          <li>
+            Then tap “Write to the developer” there. The app puts your install numbers in the email.
+            Ask us to delete the data.
+          </li>
+        </ol>
+        <p>
+          Settings also shows your latest number in the line “Install number”. You can copy it and
+          write to
+          <a href="mailto:usingsession.app@gmail.com">usingsession.app@gmail.com</a> yourself.
+        </p>
+        <p>
+          We ask PostHog to delete everything stored under these numbers, and we answer you within
+          30 days. If the deletion is still running then, we tell you. PostHog deletes events in
+          batches, usually at a weekend.
+        </p>
+        <p>
+          After you turn the switch off, nothing new is recorded. Events recorded before that can
+          still leave the phone: in about 30 seconds, or the next time the statistics start.
+        </p>
+        <p>
+          <strong>Deleting the app does not delete data that was already sent.</strong> Copy the
+          install number before you delete the app: without it we cannot find your data.
+        </p>
+        <p>
+          You can withdraw your consent at any time. This does not make the earlier processing
+          unlawful.
+        </p>
+      </section>
+
+      <section id="phone">
+        <h2>7. What stays on the phone</h2>
+        <p>
+          The app keeps on the phone your records, settings, the last game, your answer about the
+          statistics and up to 5 install numbers. If you said “Yes”, events that are not sent yet
+          also wait on the phone.
+        </p>
+        <p>
+          Depending on the phone settings, Android can put the app save (records, settings, the last
+          game, the answer and the numbers) in your own Google backup. We have no access to it.
+          After a restore on a new phone, the app asks about the statistics again.
+        </p>
+        <p>If you clear the app data in the Android settings, it is deleted from the phone.</p>
+      </section>
+
+      <section id="services">
+        <h2>8. Other services</h2>
+        <ul>
+          <li>
+            <strong>Google Play</strong> gives you the app and collects its own data about installs,
+            crashes and performance. The
+            <a href="https://policies.google.com/privacy">Google privacy policy</a> applies to it.
+            The install and crash reports there do not show us who you are. We see your public name
+            if you write a review, and your email address if you join a test by an email list. We
+            use that address only for the test and remove it from the list after the test ends, or
+            earlier if you ask.
+          </li>
+          <li>
+            <strong>Email.</strong> When you write to us, we get your address, the text, the app
+            version and the install numbers, if there are any. You can remove the numbers before you
+            send the email. Our mail is processed by Gmail, a Google service. We use your email only
+            to answer you and to do what you ask. We keep it no longer than 1 year after the
+            conversation ends.
+          </li>
+          <li>
+            <strong>This site</strong> is on GitHub Pages. GitHub may log the IP addresses of
+            visitors: see the
+            <a
+              href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement"
+              >GitHub privacy statement</a
+            >.
+          </li>
+        </ul>
+      </section>
+
+      <section id="rights">
+        <h2>9. Your rights</h2>
+        <p>You have the right to:</p>
+        <ul>
+          <li>know what data about you we process, and see it;</li>
+          <li>correct it or have it deleted;</li>
+          <li>withdraw your consent;</li>
+          <li>object to the processing;</li>
+          <li>
+            complain to the
+            <a href="https://ombudsman.gov.ua/"
+              >Ukrainian Parliament Commissioner for Human Rights</a
+            >
+            or go to court.
+          </li>
+        </ul>
+        <p>
+          If you live in another country, you can also complain to the data protection authority
+          there.
+        </p>
+        <p>
+          To use your rights, write to
+          <a href="mailto:usingsession.app@gmail.com">usingsession.app@gmail.com</a> and add the
+          install number, so we can find the data.
+        </p>
+      </section>
+
+      <section id="age">
+        <h2>10. Age</h2>
+        <p>
+          The app is for adults, from 18 years. We do not knowingly collect data of people under 18.
+          If you think that we did, write to us and we will delete it.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>11. Changes to this policy</h2>
+        <p>
+          When the policy changes, we change the date at the top. If we want to collect new kinds of
+          data, we tell you about it in the app first, and ask for your consent again where it is
+          needed.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <p>
+        UsingSession, <a href="mailto:usingsession.app@gmail.com">usingsession.app@gmail.com</a>
+      </p>
+      <p><a href="../../../">About the developer</a></p>
+    </footer>
+  </body>
+</html>
